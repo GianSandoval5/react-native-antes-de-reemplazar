@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Antes de Reemplazar",
+    "slug": "antes-de-reemplazar",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Conectar con el sandbox MobileLab de desarrollo.",
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true }
+      }
+    },
+    "android": { "package": "dev.giansandoval.antesdereemplazar" },
+    "plugins": [
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]
+    ]
+  }
+}

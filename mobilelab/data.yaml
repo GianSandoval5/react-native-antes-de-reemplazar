@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  repair_cases:
+    path: /api/repair-cases
+    id: id
+    seed: seeds/repair_cases.json

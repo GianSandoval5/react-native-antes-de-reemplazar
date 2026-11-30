@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "owner": "GianSandoval5",
+  "request": {
+    "framework": "react-native",
+    "repo_name": "react-native-antes-de-reemplazar",
+    "app_name": "antes_de_reemplazar",
+    "project_dir": "projects/antes-de-reemplazar",
+    "description": "Diario local para documentar intentos de reparaci\u00f3n y decisiones con Expo y MobileLab SQLite."
+  },
+  "source_sha": "6e9b96528bd3d33866c3d87b16d34798f1ff00ef",
+  "run_url": "https://github.com/GianSandoval5/mobile-ai-factory/actions/runs/46436693229",
+  "sdk": {
+    "node": "v22.23.5",
+    "packages": {
+      "expo": "~57.0.33",
+      "expo-build-properties": "~57.0.23",
+      "expo-status-bar": "~57.0.1",
+      "react": "19.2.3",
+      "react-native": "0.86.3",
+      "react-native-safe-area-context": "~5.7.0"
+    }
+  },
+  "tests_passed": 15,
+  "coverage_lines": {
+    "hit": 206,
+    "found": 234
+  },
+  "analysis": "passed",
+  "build": {
+    "kind": "expo-android-bundle",
+    "status": "passed"
+  },
+  "dependency_audit": {
+    "provider": "npm audit",
+    "scope": "production",
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 3,
+      "high": 0,
+      "critical": 0,
+      "total": 3
+    }
+  },
+  "source_digest": "2e97fa90025df2cbe2d5ca0f667a845d9335baae8962241ef280aa838dc88f39"
+}
